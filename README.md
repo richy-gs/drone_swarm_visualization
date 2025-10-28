@@ -56,7 +56,7 @@ pip install -r requirements.txt --break-system-packages
 python main_demo.py
 ```
 
-This will generate all visualizations and save them to `/mnt/user-data/outputs/`:
+This will generate all visualizations and save them to `outputs/`:
 
 1. **wave_amplitude_function.png** - Spatial distribution of wave amplitudes
 2. **wave_snapshots.png** - Wave motion at different time points
